@@ -49,7 +49,9 @@
                             </td>
 
                             <td class="px-6 py-4">
-                                <a href="#" class="font-medium text-blue-600 dark:text-blue-500 hover:underline">Edit</a>
+                                <button><a href="{{url('dashboard/permissions/'.$permission->id.'/edit')}}" class="font-medium text-blue-600 dark:text-blue-500 hover:underline">Edit</a></button>
+                                <span>/</span>
+                                <a onclick="confirm('Are you Sure?')" href="{{url('dashboard/permissions/'.$permission->id.'/delete')}}" class="font-medium bg-danger text-white hover:underline">Delete</a>
                             </td>
                         </tr>
 
